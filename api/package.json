@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "dev": "node --watch ./server.ts",
+    "dev": "node --watch --env-file=.env ./server.ts",
+    "start": "node ./server.ts",
     "check": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
